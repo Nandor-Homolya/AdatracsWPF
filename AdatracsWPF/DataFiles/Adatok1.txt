@@ -1,0 +1,4 @@
+Sorszam;Nev;Osszeg
+1;Dezsõ;3000
+2;Vilma;5000
+3;József;7000
